@@ -1,0 +1,378 @@
+body {
+  font-family: 'Fredoka', sans-serif;
+  color: beige;
+  margin: 0;
+  background-color: #fdfdfd;
+}
+
+.logo {
+  width: 150px;
+  display: block;
+  margin: 20px;
+  justify-content: left;
+}
+
+/* HEADER */
+.container-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+}
+
+/* garante que o menu fique alinhado à direita */
+header {
+  background: linear-gradient(90deg, #7f7f81, #c4944d);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .container-header {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .menu ul {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+}
+
+/* Ajustes gerais para telas menores */
+@media (max-width: 1024px) {
+  .signos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .signos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .horoscopo h2 {
+    font-size: 36px;
+  }
+
+  .signo {
+    padding: 30px;
+    max-width: 280px;
+  }
+}
+
+.hero {
+  display: flex;
+  padding: 100px 20px;
+  color: #feffc7;
+  text-align: left;
+  justify-content: space-between;
+  background: linear-gradient(120deg, #d6b72c 0%, #ffeed7 20%, #856c88 60%, #b6bcc2 100%);
+  position: relative;
+}
+
+.hero .menu {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+}
+
+.hero .menu ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+   font-family: more sugar;
+}
+
+.hero .menu a {
+  text-decoration: none;
+  color: #fffce0;
+  font-size: 18px;
+  font-weight: bold;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.hero .menu a:hover {
+  color: #968f7d;
+  transform: scale(1.05);
+}
+
+.hero h1 {
+  font-size: 50px;
+  color: #bdbaac;
+  font-family: more sugar;
+}
+
+.hero span {
+  color: #837e71;
+}
+
+.hero p {
+  color: #414244;
+  font-size: 20px;
+  font-family: 'Fredoka', sans-serif;
+}
+
+.btn {
+  background: #6d4568;
+  color: white;
+  padding: 0.8rem 1.6rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-family: bright;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #5744a9;
+}
+
+.caracol {
+  text-align: right;
+}
+
+.caracol img {
+  width: 65%;
+  max-width: 100%;
+}
+
+/* Horóscopo */
+
+@font-face {
+    font-family: "more sugar";
+    src: url(../components/font/MoreSugar-Regular.ttf);
+}
+.horoscopo {
+  padding: 50px 20px;
+  background: linear-gradient(83deg, #c4944d, #7f7f81, #caad82);
+  color: #fff7de;
+  text-align: left;
+}
+
+.horoscopo h2 {
+  font-size: 50px;
+  margin-bottom: 30px;
+  font-family: more sugar;
+}
+
+.signos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px;
+  justify-items: center;
+}
+
+.signo {
+  background: rgba(114, 115, 119, 0.2);
+  padding: 120px;
+  border-radius: 35px;
+  width: 220px;
+  transition: 0.3s;
+}
+
+.signo:hover {
+  transform: translateY(-5px);
+  background: rgba(222, 223, 159, 0.205);
+}
+
+.signo img {
+  width: 200px;
+  margin-bottom: 35px;
+}
+
+.signo h3 {
+  color: #fff;
+  font-size: 30px;
+}
+
+.signo p {
+  font-size: 20px;
+}
+
+/* Destaques */
+
+@font-face {
+  font-family: bright;
+  src: url(../components/font/Bright\ DEMO.otf);
+}
+.destaques {
+  background: linear-gradient(18deg, #a5769b, #a986c5, #484f58);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.destaques h2 {
+  color: rgb(221, 221, 187);
+  margin-bottom: 50px;
+  font-family: bright;
+  font-size: 50px;
+}
+
+.cards p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: rgb(78, 80, 69);
+}
+
+.cards h3 {
+  color: rgb(162, 172, 121);
+  font-size: 35px;
+  font-family: bright;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: beige;
+  border: 2px solid rgb(228, 218, 133);
+  border-radius: 20px;
+  padding: 40px;
+  width: 350px;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 80px;
+  margin-bottom: 15px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(163, 160, 160, 0.2);
+}
+
+/* Depoimentos */
+
+.depoimentos {
+  background: linear-gradient(18deg, #ece0d1, #6d7281, #946491);
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.cards-depoimentos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  color: #444447;
+}
+
+.depoimento {
+  background: #dfdfce;
+  border-radius: 20px;
+  padding: 30px;
+  width: 300px;
+  font-style: italic;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.depoimentos h2 {
+  color: #d7d8b7;
+  font-family: bright;
+  font-size: 40px;
+}
+
+.depoimentos p {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+/* botão fixo no canto inferior direito */
+.voltar-topo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #383b4171;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.voltar-topo:hover {
+  background-color: #444;
+}
+
+/* Footer */
+.footer {
+  background: linear-gradient(120deg, #807762, #e6d1d9, #52525e);
+  padding: 80px 40px 40px;
+  color: #444;
+  font-family: 'Fredoka', sans-serif;
+  text-align: center;
+  position: relative;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-section {
+  flex: 1 1 250px;
+}
+
+.footer-section h3 {
+  font-size: 22px;
+  color: #7b6fa6;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footer-section p,
+.footer-section a {
+  font-size: 16px;
+  color: #555;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-section a:hover {
+  color: #8a64b8;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color: #7b6fa6;
+  font-size: 22px;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #b28dd2;
+}
+
+.footer-logo {
+  margin-top: 40px;
+}
+
+.footer-logo img {
+  width: 110px;
+  margin-bottom: 5px;
+}
+
+.footer-logo p {
+  font-family: 'More Sugar', cursive;
+  font-size: 20px;
+  color: #7b6fa6;
+}

@@ -1,0 +1,341 @@
+body {
+  font-family: 'Fredoka', sans-serif;
+  color: beige;
+  margin: 0;
+  background-color: #fdfdfd;
+}
+
+.logo {
+  width: 150px;
+  display: block;
+  margin: 20px;
+  justify-content: left;
+}
+
+/* HEADER */
+.container-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+}
+
+/* garante que o menu fique alinhado à direita */
+header {
+  background: linear-gradient(90deg, #7f7f81, #c4944d);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .container-header {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .menu ul {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+}
+
+/* Ajustes gerais para telas menores */
+@media (max-width: 1024px) {
+  .signos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .signos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .horoscopo h2 {
+    font-size: 36px;
+  }
+
+  .signo {
+    padding: 30px;
+    max-width: 280px;
+  }
+}
+
+.hero {
+  display: flex;
+  padding: 100px 20px;
+  color: #feffc7;
+  text-align: left;
+  justify-content: space-between;
+  background: linear-gradient(120deg, #cec6a3 0%, #8b9fa7 20%, #9e84a0 60%, #95a1b4 100%);
+  position: relative;
+}
+
+.hero .menu {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+}
+
+.hero .menu ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+   font-family: more sugar;
+}
+
+.hero .menu a {
+  text-decoration: none;
+  color: #fffce0;
+  font-size: 18px;
+  font-weight: bold;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.hero .menu a:hover {
+  color: #7d8296;
+  transform: scale(1.05);
+}
+
+.hero h1 {
+  font-size: 50px;
+  color: #fdfce6;
+  font-family: more sugar;
+}
+
+.hero p {
+  color: #fdf7d6;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 20px;
+}
+
+@font-face {
+  font-family: bright;
+  src: url(../components/font/Bright\ DEMO.otf);
+}
+
+.btn {
+  background: #40424b;
+  color: white;
+  padding: 25px 50px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-family: bright;
+  font-weight: 60;
+  transition: 0.3s;
+  font-size: 28px;
+}
+
+.btn:hover {
+  background: #7b7696;
+}
+
+.caracol {
+  text-align: right;
+}
+
+.caracol img {
+  width: 55%;
+  max-width: 100%;
+}
+
+/* Horóscopo */
+
+@font-face {
+    font-family: "more sugar";
+    src: url(../components/font/MoreSugar-Regular.ttf);
+}
+.horoscopo {
+  padding: 50px 20px;
+  background: linear-gradient(120deg, #a86ba5, #fffadd, #84909b, #a84dc4);
+  color: #fff7de;
+  text-align: left;
+}
+
+.horoscopo h2 {
+  font-size: 50px;
+  margin-bottom: 30px;
+  font-family: more sugar;
+}
+
+.signos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px;
+  justify-items: center;
+}
+
+.signo {
+  background: rgba(114, 115, 119, 0.2);
+  padding: 120px;
+  border-radius: 35px;
+  width: 220px;
+  transition: 0.3s;
+}
+
+.signo:hover {
+  transform: translateY(-5px);
+  background: rgba(222, 223, 159, 0.205);
+}
+
+.signo img {
+  width: 200px;
+  margin-bottom: 35px;
+}
+
+.signo h3 {
+  color: #fff;
+  font-size: 30px;
+}
+
+.signo p {
+  font-size: 20px;
+}
+/* Footer */
+.footer {
+  background: linear-gradient(120deg, #f7efda, #e6d1d9, #b8b8db);
+  padding: 80px 40px 40px;
+  color: #444;
+  font-family: 'Fredoka', sans-serif;
+  text-align: center;
+}
+
+.footer-logo img {
+  width: 110px;
+  margin-bottom: 5px;
+}
+
+.footer-logo p {
+  font-family: 'More Sugar', cursive;
+  font-size: 20px;
+  color: #7b6fa6;
+}
+
+/* Responsivo */
+@media (max-width: 1024px) {
+  .signos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero .menu ul {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .signos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .horoscopo h2 {
+    font-size: 36px;
+  }
+
+  .signo {
+    padding: 30px;
+    max-width: 280px;
+  }
+}
+
+/* botão fixo no canto inferior direito */
+.voltar-topo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #383b4171;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.voltar-topo:hover {
+  background-color: #444;
+}
+
+/* Footer */
+.footer {
+  background: linear-gradient(120deg, #807762, #e6d1d9, #52525e);
+  padding: 80px 40px 40px;
+  color: #444;
+  font-family: 'Fredoka', sans-serif;
+  text-align: center;
+  position: relative;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-section {
+  flex: 1 1 250px;
+}
+
+.footer-section h3 {
+  font-size: 22px;
+  color: #7b6fa6;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footer-section p,
+.footer-section a {
+  font-size: 16px;
+  color: #555;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-section a:hover {
+  color: #8a64b8;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color: #7b6fa6;
+  font-size: 22px;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #b28dd2;
+}
+
+.footer-logo {
+  margin-top: 40px;
+}
+
+.footer-logo img {
+  width: 110px;
+  margin-bottom: 5px;
+}
+
+.footer-logo p {
+  font-family: 'More Sugar', cursive;
+  font-size: 20px;
+  color: #7b6fa6;
+}
